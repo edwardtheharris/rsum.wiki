@@ -5,7 +5,7 @@ Welcome to rsum Documentation
 Contents:
 
 * `Data Structure <Data-Structure>`_
-  * `Schema Diagram <Data-Structure#schema-diagram>`_
+   * `Schema Diagram <Data-Structure#schema-diagram>`_
 * `Django Control Flow <Django-Control-Flow>`_
 Welcome to the rsum wiki!
 
