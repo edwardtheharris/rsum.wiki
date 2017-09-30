@@ -2,8 +2,7 @@
 Data Structure
 **************
 
-![Data Structure
-Diagram](https://raw.githubusercontent.com/executive-consultants-of-los-angeles/rsum/master/files/docs/data-structure-yml.png)
+[image]
 
 ## Schema Diagram
 
