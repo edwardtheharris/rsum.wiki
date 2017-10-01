@@ -24,4 +24,22 @@ rsum package docs
 Data Structure
 ==============
 
-.. image:: img/data-structure-yml.png
+.. image:: img/data-strcuture-yml.png
+
+
+Schema
+======
+
+.. image:: img/schema.png
+
+
+Django Control Flow
+===================
+
+.. image:: img/django-flowchart.png
+
+
+Network
+=======
+
+.. image:: img/network.png
