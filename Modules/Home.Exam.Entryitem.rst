@@ -12,6 +12,10 @@ Test class for the entry item test case.
 
       Setup the EntryItemTestCase.
 
+   **test_save_entry_item()**
+
+      Test saving an EnryItem.
+
 **class
 home.exam.entryitem.GetEntryItemTestCase(methodName='runTest')**
 
