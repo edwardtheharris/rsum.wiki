@@ -6,8 +6,6 @@ Test classes for entry model.
 
 -[ Classes ]-
 
-+------------------------------------+--------------------------------------------------------------------------------------------+
-| ``EntryTestCase``([methodName])    | Test class for the Entry model.                                                            |
-+------------------------------------+--------------------------------------------------------------------------------------------+
-| ``GetEntryTestCase``([methodName]) | Class for testing the get methods for entries.                                             |
-+------------------------------------+--------------------------------------------------------------------------------------------+
+**class home.exam.entry.EntryTestCase(methodName='runTest')**
+
+   Test class for the Entry model.
