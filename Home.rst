@@ -36,7 +36,7 @@ Schema
 Django Control Flow
 ===================
 
-.. image:: img/django-flowchart.png
+.. image:: img/flowchart-django.png
 
 
 Network
