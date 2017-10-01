@@ -8,40 +8,40 @@ Test cases for the home.schema.cv module.
 
    CVTestCase class.
 
-   **setUp()**
+**CVTestCase.setUp()**
 
-      Set up the CVTestCase class.
+   Set up the CVTestCase class.
 
-   **test_check_sections()**
+**CVTestCase.test_check_sections()**
 
-      Test the check_sections method, currently broken.
+   Test the check_sections method, currently broken.
 
-   **test_save_abridged_cv()**
+**CVTestCase.test_save_abridged_cv()**
 
-      Test save for abridged cv.
+   Test save for abridged cv.
 
 **class home.exam.cv.CVGetsTestCase(methodName='runTest')**
 
    Test class for CV get methods.
 
-   **setUp()**
+**CVGetsTestCase.setUp()**
 
-      Set up test class for cv get mehtods.
+   Set up test class for cv get mehtods.
 
-   **test_get_cv()**
+**CVGetsTestCase.test_get_cv()**
 
-      Broken, test get cv.
+   Broken, test get cv.
 
-   **test_get_experience()**
+**CVGetsTestCase.test_get_experience()**
 
-      Broken, test get experience.
+   Broken, test get experience.
 
-   **test_get_skills()**
+**CVGetsTestCase.test_get_skills()**
 
-      Broken, test get skills.
+   Broken, test get skills.
 
-   **test_get_values()**
+**CVGetsTestCase.test_get_values()**
 
-      Broken, test get values.
+   Broken, test get values.
 
-      Note: This will be fixed as soon as I have the bandwidth.
+   Note: This will be fixed as soon as I have the bandwidth.
