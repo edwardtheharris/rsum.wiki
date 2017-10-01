@@ -10,4 +10,4 @@ rsum package docs
 
 * `rsum.settings <Modules/Rsum.Settings>`_
 * `rsum.settings.rsum <Modules/Rsum.Settings.Rsum>`_
-* `wsgi interface <Modules/Rsum.Wsgi>`_
+* `rsum.wsgi <Modules/Rsum.Wsgi>`_
