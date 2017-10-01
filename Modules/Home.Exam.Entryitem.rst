@@ -16,6 +16,14 @@ Test class for the entry item test case.
 
       Test saving an EnryItem.
 
+**EntryItemTestCase.setUp()**
+
+   Setup the EntryItemTestCase.
+
+**EntryItemTestCase.test_save_entry_item()**
+
+   Test saving an EnryItem.
+
 **class
 home.exam.entryitem.GetEntryItemTestCase(methodName='runTest')**
 
@@ -28,3 +36,11 @@ home.exam.entryitem.GetEntryItemTestCase(methodName='runTest')**
    **test_get_entry_item()**
 
       Test getting an EntryItem.
+
+**GetEntryItemTestCase.setUp()**
+
+   Setup testing for EntryItem get methods.
+
+**GetEntryItemTestCase.test_get_entry_item()**
+
+   Test getting an EntryItem.
