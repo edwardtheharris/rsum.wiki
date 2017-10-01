@@ -24,4 +24,4 @@ rsum package docs
 Data Structure
 ==============
 
-[image]
+.. image:: img/data-structure-yml.png
