@@ -42,5 +42,6 @@ Test cases for the home.schema.cv module.
 
    **test_get_values()**
 
-      Broken, test get values. .. note:: This will be fixed as soon as
-      I have the bandwidth.
+      Broken, test get values.
+
+      Note: This will be fixed as soon as I have the bandwidth.
