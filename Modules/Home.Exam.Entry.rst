@@ -12,8 +12,20 @@ Test classes for entry model.
 
    **setUp()**
 
+      Setup for EntryTestCase.
+
    **test_save_entry()**
+
+      Test saving an entry to the Entry model.
 
 **class home.exam.entry.GetEntryTestCase(methodName='runTest')**
 
    Class for testing the get methods for entries.
+
+   **setUp()**
+
+      Setup the GetEntryTestCase.
+
+   **test_get_entry()**
+
+      Test getting an entry.
