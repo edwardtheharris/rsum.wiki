@@ -11,3 +11,4 @@ rsum package docs
 * `rsum.settings <Modules/Rsum.Settings>`_
 * `rsum.settings.rsum <Modules/Rsum.Settings.Rsum>`_
 * `rsum.wsgi <Modules/Rsum.Wsgi>`_
+* `rsum.urls <Modules/Rsum.Urls>`_
