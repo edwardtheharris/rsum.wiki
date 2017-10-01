@@ -13,15 +13,19 @@ home.exam.projectitem.ProjectItemTestCase(methodName='runTest')**
 
    Setup for ProjectItem save tests.
 
+**ProjectItemTestCase.test_save_project_items()**
+
+   Test for saving ProjectItems.
+
 **class
 home.exam.projectitem.GetProjectItemTestCase(methodName='runTest')**
 
    Class for testing ProjectItem get.
 
-   -[ Classes ]-
+**GetProjectItemTestCase.setUp()**
 
-   +------------------------------------------+--------------------------------------------------------------------------------------------+
-   | ``GetProjectItemTestCase``([methodName]) | Class for testing ProjectItem get.                                                         |
-   +------------------------------------------+--------------------------------------------------------------------------------------------+
-   | ``ProjectItemTestCase``([methodName])    | Test class for ProjectItem saves.                                                          |
-   +------------------------------------------+--------------------------------------------------------------------------------------------+
+   Setup ProjectItem get tests.
+
+**GetProjectItemTestCase.test_get_project_item()**
+
+   Test ProjectItem get method.
