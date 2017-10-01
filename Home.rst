@@ -18,3 +18,10 @@ rsum package docs
 * `home.exam <Modules/Home.Exam>`_
 * `rsum.wsgi <Modules/Rsum.Wsgi>`_
 * `rsum.urls <Modules/Rsum.Urls>`_
+* `home.tests <Modules/Home.Tests>`_
+* `home.views <Modules/Home.Views>`_
+
+Data Structure
+==============
+
+[image]
