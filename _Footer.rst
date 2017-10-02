@@ -1,19 +1,20 @@
-http://xander.ecla.solutions http://jess.ecla.solutions
-
+http://xander.ecla.solutions
+http://jess.ecla.solutions
 
 Data Structure
-**************
+--------------
 
-[image]
-
+.. image:: img/data-structure-yml.png
 
 Django Control Flow
-*******************
+-------------------
 
-[image]
-
+.. image:: img/flowchart-django.png
 
 Network
-*******
+-------
 
-[image]
+.. image:: img/network.png
+
+
+.. vim: ft=rst sts=3 ts=3 sw=3:
