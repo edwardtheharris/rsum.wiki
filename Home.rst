@@ -8,5 +8,5 @@ rsum package docs
 | `rsum.settings.rsum                                      | Settings related to individual rsums.                                                      |
 +----------------------------------------------------------+--------------------------------------------------------------------------------------------+
 
-* `rsum.settings <Modules/Rsum.Settings>`_
+* `rsum.settings <modules/rsum.settings>`_
 * `rsum.settings.rsum <Modules/Rsum.Settings.Rsum>`_
