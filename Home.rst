@@ -11,6 +11,8 @@ rsum package docs
 +----------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `home.schema                                                   | Model class files for rsum home application.                                               |
 +----------------------------------------------------------------+--------------------------------------------------------------------------------------------+
+| `home.schema.cv                                                | Module containing the CV Model class.                                                      |
++----------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `home.models                                                   | Models for rsum home application.                                                          |
 +----------------------------------------------------------------+--------------------------------------------------------------------------------------------+
 | `home.exam                                                     | Test class files for rsum home application.                                                |
@@ -34,6 +36,7 @@ rsum package docs
 * `rsum.settings.rsum <Modules/Rsum.Settings.Rsum>`_
 * `home <Modules/Home>`_
 * `home.schema <Modules/Home.Schema>`_
+* `home.schema.cv <Modules/Home.Schema.Cv>`_
 * `home.models <Modules/Home.Models>`_
 * `home.exam <Modules/Home.Exam>`_
 * `home.exam.cv <Modules/Home.Exam.Cv>`_
