@@ -1,3 +1,0 @@
-
-home.exam.projectitem
-*********************
